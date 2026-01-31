@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <meta charset="UTF-8">
+    <title>Tutorial</title>
+    <style>
+        h1 {
+            color: rgb(255, 136, 0);
+        }
+        h1, p {
+            text-align: center;
+        }
+        .Solar-system {
+            border: 2px solid rgb(255, 217, 0);
+            padding: 10px;
+            margin: 10px;
+            background-color: yellow;
+        }
+        .alert {
+            color: #000;
+            background-color: rgb(255, 102, 0);
+            padding: 10px;
+            font-size: 20px;
+            max-width: 700px;
+            margin: 10px auto;
+            line-height: 1.4;
+            border-radius: 6px;
+            box-sizing: border-box;
+            word-break: break-word;
+        }
+    </style>
+</head>
+
+<body>
+    <div id="Solar-system">
+        <div class="Solar-system">
+            <div>
+    <h1>
+        Our Solar system
+    </h1>
+            </div>
+        </div>
+    </div>
+    <script>
+        let div = document.createElement("div");
+        div.id = "paragraph";
+        div.className = "alert";
+        div.innerHTML = "<p>The solar system is made up of the sun. It has eight planets that orbit around it. There are moons that circle many planets. Asteroids and comets also move within it. All objects are held together by gravity.</p>";
+        document.querySelector('.Solar-system').appendChild(div);
+        let heading = document.getElementById("Heading");
+    </script>
+</body>
+
+</html>
